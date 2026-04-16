@@ -1,0 +1,42 @@
+﻿@model P4_TallerS4.Models.Estudiante
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Estudiante</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.nombreEstudiante)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.nombreEstudiante)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.apellidoEstudiante)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.apellidoEstudiante)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.carreraEstudiante)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.carreraEstudiante)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.idEstudiante }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
